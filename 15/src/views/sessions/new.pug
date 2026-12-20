@@ -1,0 +1,16 @@
+doctype html
+html
+  head
+    title Login
+  body
+    if error
+      p= error
+    form(action="/sessions" method="post")
+      div
+        label Имя пользователя
+          input(type="text" name="username")
+      div
+        label Пароль
+          input(type="password" name="password")
+      div
+        input(type="submit" value="Войти")

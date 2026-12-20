@@ -1,0 +1,8 @@
+extends ../layout/page.pug
+
+block content
+  h1= user.username
+  p
+    strong Email: 
+    span= user.email
+  a(href="/users") Back to list

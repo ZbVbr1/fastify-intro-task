@@ -1,0 +1,11 @@
+doctype html
+html
+  head
+    title Fastify App
+  body
+    if username
+      p= username
+      form(action="/sessions/delete" method="post")
+        input(type="submit" value="Выйти")
+    else
+      a(href="/sessions/new") Войти
